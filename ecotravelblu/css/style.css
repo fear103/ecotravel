@@ -42,7 +42,7 @@ nav a {
     display: flex;
     align-items: center;
     justify-content: center;
-    color: white;
+    color: black;
     text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
 }
 
@@ -62,3 +62,4 @@ main {
     text-align: center;
 
 }
+
